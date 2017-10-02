@@ -1,0 +1,1 @@
+http://www.rubydoc.info/gems/youtube/0.8.6/YouTube
